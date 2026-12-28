@@ -103,11 +103,11 @@ Windows：
 macOS / Linux：
 
 ```bash
-chmod +x start.sh
-./start.sh
+chmod +x restart.sh
+./restart.sh
 ```
 
-首次运行自动准备虚拟环境、Python 依赖、浏览器组件和 `config.yaml`，随后打开 `http://127.0.0.1:8000`。
+首次运行自动准备虚拟环境、Python 依赖、浏览器组件和 `config.yaml`，随后打开 `http://127.0.0.1:56981`。
 
 ## 使用文档
 

@@ -102,11 +102,11 @@ Windows:
 macOS / Linux:
 
 ```bash
-chmod +x start.sh
-./start.sh
+chmod +x restart.sh
+./restart.sh
 ```
 
-First launch automatically creates `.venv`, installs dependencies and browser components, generates `config.yaml`, and opens `http://127.0.0.1:8000`.
+First launch automatically creates `.venv`, installs dependencies and browser components, generates `config.yaml`, and opens `http://127.0.0.1:56981`.
 
 ## Tech Stack
 

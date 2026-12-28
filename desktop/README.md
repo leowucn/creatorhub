@@ -1,6 +1,6 @@
 # 桌面分发（Windows / macOS）
 
-桌面启动中心使用独立 React + Radix UI 界面，Windows 使用 WebView2，macOS 使用系统 WKWebView。不替换 `start.cmd` / `start.sh`。macOS 原生构建、签名与验收见 [MACOS.md](MACOS.md)；尚未进行 Mac 真机验收的构建不作为正式安装包发布。
+桌面启动中心使用独立 React + Radix UI 界面，Windows 使用 WebView2，macOS 使用系统 WKWebView。不替换 `start.cmd` / `restart.sh`。macOS 原生构建、签名与验收见 [MACOS.md](MACOS.md)；尚未进行 Mac 真机验收的构建不作为正式安装包发布。
 
 ## 普通用户
 
